@@ -1,0 +1,11 @@
+.analytics-page {
+  max-width: 1200px;
+}
+
+.analytics-table {
+  overflow-x: auto;
+}
+
+.analytics-table table {
+  width: 100%;
+}
